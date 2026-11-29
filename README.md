@@ -3,14 +3,17 @@
 ## 科技爱好者周刊
 - 2026/11/27 [科技爱好者周刊（第 421 期）：AI 的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## This Week in Plasma
-- 2026/11/28 [This Week in Plasma: Emoji On-Screen Keyboard](https://blogs.kde.org/2026/11/28/this-week-in-plasma-emoji-on-screen-keyboard/) | [More](channels/This%20Week%20in%20Plasma.md)
+## V2EX 周报
+- 2026/11/29 [✨ V2EX 周报 本周热门主题及高赞回复 11.21-11.27](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
 ## GitHub Trending Weekly
-- 2026/11/28 [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/11/29 [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/11/28 [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/11/29 [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## This Week in Plasma
+- 2026/11/28 [This Week in Plasma: Emoji On-Screen Keyboard](https://blogs.kde.org/2026/11/28/this-week-in-plasma-emoji-on-screen-keyboard/) | [More](channels/This%20Week%20in%20Plasma.md)
 
 ## Web Review
 - 2026/11/27 [Web Review, Week 2026-48](https://ervin.ipsquad.net/blog/2026/11/27/web-review-week-2026-48/) | [More](channels/Web%20Review.md)
@@ -62,9 +65,6 @@
 
 ## zdyxry Weekly Issue
 - 2026/11/22 [Weekly Issue-《跑步救我千千万万遍》](https://zdyxry.github.io/2026/11/22/Weekly-Issue-Running-has-saved-me/) | [More](channels/zdyxry%20Weekly%20Issue.md)
-
-## V2EX 周报
-- 2026/11/22 [✨ V2EX 周报 本周热门主题及高赞回复 11.14-11.20](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
 ## GitHub一周热点汇总
 - 2026/11/20 [GitHub一周热点第139期](https://itcoffee66.github.io/githubweekly/139.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
