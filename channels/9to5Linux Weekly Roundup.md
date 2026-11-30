@@ -1,3 +1,4 @@
+- [9to5Linux Weekly Roundup: November 29th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-november-29th-2026)
 - [9to5Linux Weekly Roundup: November 22nd, 2026](https://9to5linux.com/9to5linux-weekly-roundup-november-22nd-2026)
 - [9to5Linux Weekly Roundup: November 15th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-november-15th-2026)
 - [9to5Linux Weekly Roundup: November 8th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-november-8th-2026)

@@ -1,3 +1,4 @@
+- [Weekly Issue-《恋爱兄妹2》](https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/)
 - [Weekly Issue-《跑步救我千千万万遍》](https://zdyxry.github.io/2026/11/22/Weekly-Issue-Running-has-saved-me/)
 - [Weekly Issue-《走马上任》](https://zdyxry.github.io/2026/11/15/Weekly-Issue-lets-go/)
 - [Weekly Issue-《何以为战》](https://zdyxry.github.io/2026/11/01/Weekly-Issue-Why-War/)

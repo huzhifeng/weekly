@@ -3,14 +3,26 @@
 ## 科技爱好者周刊
 - 2026/11/27 [科技爱好者周刊（第 421 期）：AI 的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## V2EX 周报
-- 2026/11/29 [✨ V2EX 周报 本周热门主题及高赞回复 11.21-11.27](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
+## 胡言乱语
+- 2026/11/30 [20261130的胡言乱语](https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | [More](channels/%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD.md)
+
+## DistroWatch Weekly
+- 2026/11/30 [DistroWatch Weekly, Issue 1201](https://distrowatch.com/weekly.php?issue=20261130) | [More](channels/DistroWatch%20Weekly.md)
 
 ## GitHub Trending Weekly
-- 2026/11/29 [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/11/30 [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/11/29 [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/11/30 [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## zdyxry Weekly Issue
+- 2026/11/29 [Weekly Issue-《恋爱兄妹2》](https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/) | [More](channels/zdyxry%20Weekly%20Issue.md)
+
+## 9to5Linux Weekly Roundup
+- 2026/11/29 [9to5Linux Weekly Roundup: November 29th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-november-29th-2026) | [More](channels/9to5Linux%20Weekly%20Roundup.md)
+
+## V2EX 周报
+- 2026/11/29 [✨ V2EX 周报 本周热门主题及高赞回复 11.21-11.27](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
 ## This Week in Plasma
 - 2026/11/28 [This Week in Plasma: Emoji On-Screen Keyboard](https://blogs.kde.org/2026/11/28/this-week-in-plasma-emoji-on-screen-keyboard/) | [More](channels/This%20Week%20in%20Plasma.md)
@@ -57,14 +69,8 @@
 ## 一周杂记
 - 2026/11/23 [一周杂记 in Week 3 Nov 2026](http://kingsamchen.github.io/2026/11/23/weekly-2026-nov-3/) | [More](channels/%E4%B8%80%E5%91%A8%E6%9D%82%E8%AE%B0.md)
 
-## DistroWatch Weekly
-- 2026/11/23 [DistroWatch Weekly, Issue 1200](https://distrowatch.com/weekly.php?issue=20261123) | [More](channels/DistroWatch%20Weekly.md)
-
 ## Ubuntu Weekly Newsletter
 - 2026/11/23 [Ubuntu Weekly Newsletter Issue 972](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-972/92359) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
-
-## zdyxry Weekly Issue
-- 2026/11/22 [Weekly Issue-《跑步救我千千万万遍》](https://zdyxry.github.io/2026/11/22/Weekly-Issue-Running-has-saved-me/) | [More](channels/zdyxry%20Weekly%20Issue.md)
 
 ## GitHub一周热点汇总
 - 2026/11/20 [GitHub一周热点第139期](https://itcoffee66.github.io/githubweekly/139.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
@@ -80,9 +86,6 @@
 
 ## 拾月通讯
 - 2026/11/08 [2026年第45周](https://www.skyue.com/26110822.html) | [More](channels/%E6%8B%BE%E6%9C%88%E9%80%9A%E8%AE%AF.md)
-
-## 胡言乱语
-- 2026/10/26 [20261026的胡言乱语](https://www.bboy.app/2026/10/26/20261026%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | [More](channels/%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD.md)
 
 ## Taxodium
 - 2026/10/12 [Zine#60 - 追加與回顧笔記法、通風、天國拯救](https://taxodium.ink/60.html) | [More](channels/Taxodium.md)
