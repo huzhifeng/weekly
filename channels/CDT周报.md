@@ -1,3 +1,4 @@
+- [【CDT周报】第292期：希望有一天，我们所有人都不再生活在恐惧之中](https://chinadigitaltimes.net/chinese/734435.html)
 - [【CDT周报】第291期：既无大义，也无小礼，无赖治国](https://chinadigitaltimes.net/chinese/734156.html)
 - [【CDT周报】第290期：冤有头债有主，这次找对了政府](https://chinadigitaltimes.net/chinese/733931.html)
 - [【CDT周报】第289期：用一流的技术，打造一流的监控](https://chinadigitaltimes.net/chinese/733756.html)
