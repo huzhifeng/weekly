@@ -3,14 +3,23 @@
 ## 科技爱好者周刊
 - 2026/11/27 [科技爱好者周刊（第 421 期）：AI 的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## 偷懒爱好者周刊
-- 2026/12/02 [第209期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/02/第209期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
+## 科技創業週報
+- 2026/12/03 [科技創業週報 #561：3D 視覺整合進機器人控制器，系統整合廠商的報價該怎麼變？](https://blog.starrocket.io/posts/newsletter-2026-12-02/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
+
+## LWN.net Weekly Edition
+- 2026/12/03 [LWN.net Weekly Edition for December 3, 2026](https://lwn.net/Articles/1108400/) | [More](channels/LWN.net%20Weekly%20Edition.md)
+
+## FOSS Weekly
+- 2026/12/03 [FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff](https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49) | [More](channels/FOSS%20Weekly.md)
 
 ## GitHub Trending Weekly
-- 2026/12/02 [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/03 [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/02 [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/03 [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## 偷懒爱好者周刊
+- 2026/12/02 [第209期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/02/第209期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## AIGC Weekly
 - 2026/12/01 [AIGC Weekly #199](https://quaily.com/op7418/p/aigc-weekly-mbdduwl9) | [More](channels/AIGC%20Weekly.md)
@@ -57,14 +66,8 @@
 ## Self-Host Weekly
 - 2026/11/27 [Self-Host Weekly (27 November 2026)](https://selfh.st/weekly/2026-11-27/) | [More](channels/Self-Host%20Weekly.md)
 
-## 科技創業週報
-- 2026/11/26 [科技創業週報 #560：AI 穿搭助理可以代買，消費者要怎麼放心把預算交給它？](https://blog.starrocket.io/posts/newsletter-2026-11-25/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
-
 ## 二丫讲梵学习周刊
 - 2026/11/26 [学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/) | [More](channels/%E4%BA%8C%E4%B8%AB%E8%AE%B2%E6%A2%B5%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%88%8A.md)
-
-## FOSS Weekly
-- 2026/11/26 [FOSS Weekly #26.48: Owl OS, KDE's New Terminal, CachyOS' Gaming Kernel, Quoth and More Linux Stuff](https://feed.itsfoss.com/link/24361/17541405/foss-weekly-26-48) | [More](channels/FOSS%20Weekly.md)
 
 ## 有个问题
 - 2026/11/25 [如何理解原始积累？｜人间松弛指南](https://newsletter.emmmme.com/p/how-to-understand-primitive-accumulation-relaxation-guide) | [More](channels/%E6%9C%89%E4%B8%AA%E9%97%AE%E9%A2%98.md)
@@ -74,9 +77,6 @@
 
 ## GitHub一周热点汇总
 - 2026/11/20 [GitHub一周热点第139期](https://itcoffee66.github.io/githubweekly/139.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
-
-## LWN.net Weekly Edition
-- 2026/11/19 [LWN.net Weekly Edition for November 19, 2026](https://lwn.net/Articles/1107147/) | [More](channels/LWN.net%20Weekly%20Edition.md)
 
 ## 更好生活
 - 2026/11/14 [10 月小结｜独立开发产品有人付费了，然后呢？](https://quaily.com/jiayifun/p/2026-10-monthly-review) | [More](channels/%E6%9B%B4%E5%A5%BD%E7%94%9F%E6%B4%BB.md)
