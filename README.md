@@ -3,14 +3,20 @@
 ## 科技爱好者周刊
 - 2026/12/04 [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## This Week in Plasma
-- 2026/12/05 [This Week in Plasma: Rearrange-able System Tray Icons](https://blogs.kde.org/2026/12/05/this-week-in-plasma-rearrange-able-system-tray-icons/) | [More](channels/This%20Week%20in%20Plasma.md)
+## V2EX 周报
+- 2026/12/06 [✨ V2EX 周报 本周热门主题及高赞回复 11.28-12.04](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
 ## GitHub Trending Weekly
-- 2026/12/05 [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/06 [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/05 [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/06 [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## This Week in GNOME
+- 2026/12/05 [#277 Exclusive Arrows](https://thisweek.gnome.org/posts/2026/12/twig-277/) | [More](channels/This%20Week%20in%20GNOME.md)
+
+## This Week in Plasma
+- 2026/12/05 [This Week in Plasma: Rearrange-able System Tray Icons](https://blogs.kde.org/2026/12/05/this-week-in-plasma-rearrange-able-system-tray-icons/) | [More](channels/This%20Week%20in%20Plasma.md)
 
 ## Web Review
 - 2026/12/04 [Web Review, Week 2026-49](https://ervin.ipsquad.net/blog/2026/12/04/web-review-week-2026-49/) | [More](channels/Web%20Review.md)
@@ -57,14 +63,8 @@
 ## zdyxry Weekly Issue
 - 2026/11/29 [Weekly Issue-《恋爱兄妹2》](https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/) | [More](channels/zdyxry%20Weekly%20Issue.md)
 
-## V2EX 周报
-- 2026/11/29 [✨ V2EX 周报 本周热门主题及高赞回复 11.21-11.27](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
-
 ## HelloGitHub
 - 2026/11/27 [HelloGitHub 第 128 期](https://hellogithub.com/periodical/volume/128) | [More](channels/HelloGitHub.md)
-
-## This Week in GNOME
-- 2026/11/27 [#276 Enhanced Lifelines](https://thisweek.gnome.org/posts/2026/11/twig-276/) | [More](channels/This%20Week%20in%20GNOME.md)
 
 ## 二丫讲梵学习周刊
 - 2026/11/26 [学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/) | [More](channels/%E4%BA%8C%E4%B8%AB%E8%AE%B2%E6%A2%B5%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%88%8A.md)
@@ -86,6 +86,9 @@
 
 ## Taxodium
 - 2026/10/12 [Zine#60 - 追加與回顧笔記法、通風、天國拯救](https://taxodium.ink/60.html) | [More](channels/Taxodium.md)
+
+## Airing's Weekly
+- 2026/09/06 [月刊（第36期）：伊始](https://ursb.me/posts/weekly-36/) | [More](channels/Airing%27s%20Weekly.md)
 
 ## 大橘和朋友们的周刊
 - 2026/07/12 [第041期 - 晴云化狐](https://rrorangeandfriends.de/posts/2026/041) | [More](channels/%E5%A4%A7%E6%A9%98%E5%92%8C%E6%9C%8B%E5%8F%8B%E4%BB%AC%E7%9A%84%E5%91%A8%E5%88%8A.md)
