@@ -3,14 +3,26 @@
 ## 科技爱好者周刊
 - 2026/12/04 [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## V2EX 周报
-- 2026/12/06 [✨ V2EX 周报 本周热门主题及高赞回复 11.28-12.04](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
+## 潮流周刊
+- 2026/12/07 [第293期 - 西溪水杉](https://weekly.tw93.fun/posts/293/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
+
+## DistroWatch Weekly
+- 2026/12/07 [DistroWatch Weekly, Issue 1202](https://distrowatch.com/weekly.php?issue=20261207) | [More](channels/DistroWatch%20Weekly.md)
 
 ## GitHub Trending Weekly
-- 2026/12/06 [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/07 [anthropics/formal-math](https://github.com/anthropics/formal-math) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/06 [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/07 [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## zdyxry Weekly Issue
+- 2026/12/06 [Weekly Issue-《出远门》](https://zdyxry.github.io/2026/12/06/Weekly-Issue-Far-from-Home/) | [More](channels/zdyxry%20Weekly%20Issue.md)
+
+## 9to5Linux Weekly Roundup
+- 2026/12/06 [9to5Linux Weekly Roundup: December 6th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-6th-2026) | [More](channels/9to5Linux%20Weekly%20Roundup.md)
+
+## V2EX 周报
+- 2026/12/06 [✨ V2EX 周报 本周热门主题及高赞回复 11.28-12.04](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
 ## This Week in GNOME
 - 2026/12/05 [#277 Exclusive Arrows](https://thisweek.gnome.org/posts/2026/12/twig-277/) | [More](channels/This%20Week%20in%20GNOME.md)
@@ -39,9 +51,6 @@
 ## AIGC Weekly
 - 2026/12/01 [AIGC Weekly #199](https://quaily.com/op7418/p/aigc-weekly-mbdduwl9) | [More](channels/AIGC%20Weekly.md)
 
-## 潮流周刊
-- 2026/11/30 [第292期 - 亚运公园](https://weekly.tw93.fun/posts/292/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
-
 ## CDT周报
 - 2026/11/30 [【CDT周报】第292期：希望有一天，我们所有人都不再生活在恐惧之中](https://chinadigitaltimes.net/chinese/734435.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
 
@@ -54,14 +63,8 @@
 ## 胡言乱语
 - 2026/11/30 [20261130的胡言乱语](https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | [More](channels/%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD.md)
 
-## DistroWatch Weekly
-- 2026/11/30 [DistroWatch Weekly, Issue 1201](https://distrowatch.com/weekly.php?issue=20261130) | [More](channels/DistroWatch%20Weekly.md)
-
 ## Ubuntu Weekly Newsletter
 - 2026/11/30 [Ubuntu Weekly Newsletter Issue 973](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-973/92627) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
-
-## zdyxry Weekly Issue
-- 2026/11/29 [Weekly Issue-《恋爱兄妹2》](https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/) | [More](channels/zdyxry%20Weekly%20Issue.md)
 
 ## HelloGitHub
 - 2026/11/27 [HelloGitHub 第 128 期](https://hellogithub.com/periodical/volume/128) | [More](channels/HelloGitHub.md)
@@ -92,9 +95,6 @@
 
 ## 大橘和朋友们的周刊
 - 2026/07/12 [第041期 - 晴云化狐](https://rrorangeandfriends.de/posts/2026/041) | [More](channels/%E5%A4%A7%E6%A9%98%E5%92%8C%E6%9C%8B%E5%8F%8B%E4%BB%AC%E7%9A%84%E5%91%A8%E5%88%8A.md)
-
-## 猫鱼周刊
-- 2026/06/28 [猫鱼周刊 vol. 099 第 100 期撒花！](https://ameow.xyz/archives/weekly-099) | [More](channels/%E7%8C%AB%E9%B1%BC%E5%91%A8%E5%88%8A.md)
 
 ## 棱镜通讯
 - 2026/06/28 [社会学为什么在中国难以发展？｜ 隐说 NO. 27](https://wangyurui.com/posts/she-hui-xue-wei-shi-yao-zai-zhong-guo-nan-yi-fa-112bb4cd) | [More](channels/%E6%A3%B1%E9%95%9C%E9%80%9A%E8%AE%AF.md)

@@ -1,3 +1,4 @@
+- [DistroWatch Weekly, Issue 1202](https://distrowatch.com/weekly.php?issue=20261207)
 - [DistroWatch Weekly, Issue 1201](https://distrowatch.com/weekly.php?issue=20261130)
 - [DistroWatch Weekly, Issue 1200](https://distrowatch.com/weekly.php?issue=20261123)
 - [DistroWatch Weekly, Issue 1199](https://distrowatch.com/weekly.php?issue=20261116)

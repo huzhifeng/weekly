@@ -1,3 +1,6 @@
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
+- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 - [storytold/artcraft](https://github.com/storytold/artcraft)

@@ -1,3 +1,5 @@
+- [anthropics/formal-math](https://github.com/anthropics/formal-math)
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
 - [meta/astryx](https://github.com/meta/astryx)
