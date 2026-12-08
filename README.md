@@ -3,17 +3,26 @@
 ## 科技爱好者周刊
 - 2026/12/04 [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## Ubuntu Weekly Newsletter
+- 2026/12/08 [Ubuntu Weekly Newsletter Issue 974](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-974/92920) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
+
+## GitHub Trending Weekly
+- 2026/12/08 [anthropics/formal-math](https://github.com/anthropics/formal-math) | [More](channels/GitHub%20Trending%20Weekly.md)
+
+## GitHub Trending Monthly
+- 2026/12/08 [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [More](channels/GitHub%20Trending%20Monthly.md)
+
 ## 潮流周刊
 - 2026/12/07 [第293期 - 西溪水杉](https://weekly.tw93.fun/posts/293/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
 
+## CDT周报
+- 2026/12/07 [【CDT周报】第293期：重生尚未批准，逆袭已被禁止](https://chinadigitaltimes.net/chinese/734732.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
+
+## 一周杂记
+- 2026/12/07 [一周杂记 in Week 1 Dec 2026](http://kingsamchen.github.io/2026/12/07/weekly-2026-dec-1/) | [More](channels/%E4%B8%80%E5%91%A8%E6%9D%82%E8%AE%B0.md)
+
 ## DistroWatch Weekly
 - 2026/12/07 [DistroWatch Weekly, Issue 1202](https://distrowatch.com/weekly.php?issue=20261207) | [More](channels/DistroWatch%20Weekly.md)
-
-## GitHub Trending Weekly
-- 2026/12/07 [anthropics/formal-math](https://github.com/anthropics/formal-math) | [More](channels/GitHub%20Trending%20Weekly.md)
-
-## GitHub Trending Monthly
-- 2026/12/07 [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [More](channels/GitHub%20Trending%20Monthly.md)
 
 ## zdyxry Weekly Issue
 - 2026/12/06 [Weekly Issue-《出远门》](https://zdyxry.github.io/2026/12/06/Weekly-Issue-Far-from-Home/) | [More](channels/zdyxry%20Weekly%20Issue.md)
@@ -51,20 +60,11 @@
 ## AIGC Weekly
 - 2026/12/01 [AIGC Weekly #199](https://quaily.com/op7418/p/aigc-weekly-mbdduwl9) | [More](channels/AIGC%20Weekly.md)
 
-## CDT周报
-- 2026/11/30 [【CDT周报】第292期：希望有一天，我们所有人都不再生活在恐惧之中](https://chinadigitaltimes.net/chinese/734435.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
-
 ## 视野修炼
 - 2026/11/30 [视野修炼第139期 | AI 不会让时间变多](https://sugarat.top/weekly/2026-11-30.html) | [More](channels/%E8%A7%86%E9%87%8E%E4%BF%AE%E7%82%BC.md)
 
-## 一周杂记
-- 2026/11/30 [一周杂记 in Week 4 Nov 2026](http://kingsamchen.github.io/2026/12/01/weekly-2026-nov-4/) | [More](channels/%E4%B8%80%E5%91%A8%E6%9D%82%E8%AE%B0.md)
-
 ## 胡言乱语
 - 2026/11/30 [20261130的胡言乱语](https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | [More](channels/%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD.md)
-
-## Ubuntu Weekly Newsletter
-- 2026/11/30 [Ubuntu Weekly Newsletter Issue 973](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-973/92627) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
 
 ## HelloGitHub
 - 2026/11/27 [HelloGitHub 第 128 期](https://hellogithub.com/periodical/volume/128) | [More](channels/HelloGitHub.md)
@@ -95,6 +95,9 @@
 
 ## 大橘和朋友们的周刊
 - 2026/07/12 [第041期 - 晴云化狐](https://rrorangeandfriends.de/posts/2026/041) | [More](channels/%E5%A4%A7%E6%A9%98%E5%92%8C%E6%9C%8B%E5%8F%8B%E4%BB%AC%E7%9A%84%E5%91%A8%E5%88%8A.md)
+
+## 猫鱼周刊
+- 2026/06/28 [猫鱼周刊 vol. 099 第 100 期撒花！](https://ameow.xyz/archives/weekly-099) | [More](channels/%E7%8C%AB%E9%B1%BC%E5%91%A8%E5%88%8A.md)
 
 ## 棱镜通讯
 - 2026/06/28 [社会学为什么在中国难以发展？｜ 隐说 NO. 27](https://wangyurui.com/posts/she-hui-xue-wei-shi-yao-zai-zhong-guo-nan-yi-fa-112bb4cd) | [More](channels/%E6%A3%B1%E9%95%9C%E9%80%9A%E8%AE%AF.md)
