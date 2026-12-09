@@ -3,14 +3,17 @@
 ## 科技爱好者周刊
 - 2026/12/04 [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## Ubuntu Weekly Newsletter
-- 2026/12/08 [Ubuntu Weekly Newsletter Issue 974](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-974/92920) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
-
 ## GitHub Trending Weekly
-- 2026/12/08 [anthropics/formal-math](https://github.com/anthropics/formal-math) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/09 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/08 [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/09 [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## AIGC Weekly
+- 2026/12/08 [AIGC Weekly #200](https://quaily.com/op7418/p/aigc-weekly-two-hundred) | [More](channels/AIGC%20Weekly.md)
+
+## Ubuntu Weekly Newsletter
+- 2026/12/08 [Ubuntu Weekly Newsletter Issue 974](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-974/92920) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
 
 ## 潮流周刊
 - 2026/12/07 [第293期 - 西溪水杉](https://weekly.tw93.fun/posts/293/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
@@ -26,9 +29,6 @@
 
 ## zdyxry Weekly Issue
 - 2026/12/06 [Weekly Issue-《出远门》](https://zdyxry.github.io/2026/12/06/Weekly-Issue-Far-from-Home/) | [More](channels/zdyxry%20Weekly%20Issue.md)
-
-## 9to5Linux Weekly Roundup
-- 2026/12/06 [9to5Linux Weekly Roundup: December 6th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-6th-2026) | [More](channels/9to5Linux%20Weekly%20Roundup.md)
 
 ## V2EX 周报
 - 2026/12/06 [✨ V2EX 周报 本周热门主题及高赞回复 11.28-12.04](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
@@ -56,9 +56,6 @@
 
 ## 偷懒爱好者周刊
 - 2026/12/02 [第209期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/02/第209期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
-
-## AIGC Weekly
-- 2026/12/01 [AIGC Weekly #199](https://quaily.com/op7418/p/aigc-weekly-mbdduwl9) | [More](channels/AIGC%20Weekly.md)
 
 ## 视野修炼
 - 2026/11/30 [视野修炼第139期 | AI 不会让时间变多](https://sugarat.top/weekly/2026-11-30.html) | [More](channels/%E8%A7%86%E9%87%8E%E4%BF%AE%E7%82%BC.md)
