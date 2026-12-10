@@ -3,11 +3,23 @@
 ## 科技爱好者周刊
 - 2026/12/04 [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## 科技創業週報
+- 2026/12/10 [科技創業週報 #562：當語音辨識 AI 可以在個人裝置上運作，哪些產品值得重新設計？](https://blog.starrocket.io/posts/newsletter-2026-12-09/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
+
+## 试行错误
+- 2026/12/10 [Mac 外接屏的音量键是废的，但我把它救活了｜NL170](https://quaily.com/shixingcuowu/p/mac-external-display-volume-key-revived-nl170) | [More](channels/%E8%AF%95%E8%A1%8C%E9%94%99%E8%AF%AF.md)
+
+## LWN.net Weekly Edition
+- 2026/12/10 [LWN.net Weekly Edition for December 10, 2026](https://lwn.net/Articles/1111140/) | [More](channels/LWN.net%20Weekly%20Edition.md)
+
 ## GitHub Trending Weekly
-- 2026/12/09 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/10 [thesysdev/openui](https://github.com/thesysdev/openui) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/09 [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/10 [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## 偷懒爱好者周刊
+- 2026/12/09 [第210期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/09/第210期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## AIGC Weekly
 - 2026/12/08 [AIGC Weekly #200](https://quaily.com/op7418/p/aigc-weekly-two-hundred) | [More](channels/AIGC%20Weekly.md)
@@ -45,17 +57,8 @@
 ## Self-Host Weekly
 - 2026/12/04 [Self-Host Weekly (4 December 2026)](https://selfh.st/weekly/2026-12-04/) | [More](channels/Self-Host%20Weekly.md)
 
-## 科技創業週報
-- 2026/12/03 [科技創業週報 #561：3D 視覺整合進機器人控制器，系統整合廠商的報價該怎麼變？](https://blog.starrocket.io/posts/newsletter-2026-12-02/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
-
-## LWN.net Weekly Edition
-- 2026/12/03 [LWN.net Weekly Edition for December 3, 2026](https://lwn.net/Articles/1108400/) | [More](channels/LWN.net%20Weekly%20Edition.md)
-
 ## FOSS Weekly
 - 2026/12/03 [FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff](https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49) | [More](channels/FOSS%20Weekly.md)
-
-## 偷懒爱好者周刊
-- 2026/12/02 [第209期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/02/第209期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## 视野修炼
 - 2026/11/30 [视野修炼第139期 | AI 不会让时间变多](https://sugarat.top/weekly/2026-11-30.html) | [More](channels/%E8%A7%86%E9%87%8E%E4%BF%AE%E7%82%BC.md)
@@ -71,9 +74,6 @@
 
 ## 有个问题
 - 2026/11/25 [如何理解原始积累？｜人间松弛指南](https://newsletter.emmmme.com/p/how-to-understand-primitive-accumulation-relaxation-guide) | [More](channels/%E6%9C%89%E4%B8%AA%E9%97%AE%E9%A2%98.md)
-
-## 试行错误
-- 2026/11/25 [看腻了 AI 水文，我用 AI 搭了个只写「具体的人」的网站｜NL169](https://quaily.com/shixingcuowu/p/concrete-people-website-nl169) | [More](channels/%E8%AF%95%E8%A1%8C%E9%94%99%E8%AF%AF.md)
 
 ## GitHub一周热点汇总
 - 2026/11/20 [GitHub一周热点第139期](https://itcoffee66.github.io/githubweekly/139.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
