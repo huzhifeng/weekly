@@ -1,7 +1,13 @@
 # 周刊
 
 ## 科技爱好者周刊
-- 2026/12/04 [科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
+- 2026/12/10 [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
+
+## GitHub Trending Weekly
+- 2026/12/11 [thesysdev/openui](https://github.com/thesysdev/openui) | [More](channels/GitHub%20Trending%20Weekly.md)
+
+## GitHub Trending Monthly
+- 2026/12/11 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
 
 ## 科技創業週報
 - 2026/12/10 [科技創業週報 #562：當語音辨識 AI 可以在個人裝置上運作，哪些產品值得重新設計？](https://blog.starrocket.io/posts/newsletter-2026-12-09/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
@@ -12,11 +18,8 @@
 ## LWN.net Weekly Edition
 - 2026/12/10 [LWN.net Weekly Edition for December 10, 2026](https://lwn.net/Articles/1111140/) | [More](channels/LWN.net%20Weekly%20Edition.md)
 
-## GitHub Trending Weekly
-- 2026/12/10 [thesysdev/openui](https://github.com/thesysdev/openui) | [More](channels/GitHub%20Trending%20Weekly.md)
-
-## GitHub Trending Monthly
-- 2026/12/10 [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [More](channels/GitHub%20Trending%20Monthly.md)
+## FOSS Weekly
+- 2026/12/10 [FOSS Weekly #26.50: New MiniOS Review, Ashy and Velocitty Terminals, Local AI Series, Zorin OS 18.2 and More](https://feed.itsfoss.com/link/24361/17567211/foss-weekly-26-50) | [More](channels/FOSS%20Weekly.md)
 
 ## 偷懒爱好者周刊
 - 2026/12/09 [第210期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/09/第210期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
@@ -29,9 +32,6 @@
 
 ## 潮流周刊
 - 2026/12/07 [第293期 - 西溪水杉](https://weekly.tw93.fun/posts/293/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
-
-## CDT周报
-- 2026/12/07 [【CDT周报】第293期：重生尚未批准，逆袭已被禁止](https://chinadigitaltimes.net/chinese/734732.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
 
 ## 一周杂记
 - 2026/12/07 [一周杂记 in Week 1 Dec 2026](http://kingsamchen.github.io/2026/12/07/weekly-2026-dec-1/) | [More](channels/%E4%B8%80%E5%91%A8%E6%9D%82%E8%AE%B0.md)
@@ -56,9 +56,6 @@
 
 ## Self-Host Weekly
 - 2026/12/04 [Self-Host Weekly (4 December 2026)](https://selfh.st/weekly/2026-12-04/) | [More](channels/Self-Host%20Weekly.md)
-
-## FOSS Weekly
-- 2026/12/03 [FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff](https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49) | [More](channels/FOSS%20Weekly.md)
 
 ## 视野修炼
 - 2026/11/30 [视野修炼第139期 | AI 不会让时间变多](https://sugarat.top/weekly/2026-11-30.html) | [More](channels/%E8%A7%86%E9%87%8E%E4%BF%AE%E7%82%BC.md)

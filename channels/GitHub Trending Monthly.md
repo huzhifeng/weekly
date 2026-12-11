@@ -1,3 +1,4 @@
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
 - [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)

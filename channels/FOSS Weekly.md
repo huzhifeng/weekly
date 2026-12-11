@@ -1,3 +1,4 @@
+- [FOSS Weekly #26.50: New MiniOS Review, Ashy and Velocitty Terminals, Local AI Series, Zorin OS 18.2 and More](https://feed.itsfoss.com/link/24361/17567211/foss-weekly-26-50)
 - [FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff](https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49)
 - [FOSS Weekly #26.48: Owl OS, KDE's New Terminal, CachyOS' Gaming Kernel, Quoth and More Linux Stuff](https://feed.itsfoss.com/link/24361/17541405/foss-weekly-26-48)
 - [FOSS Weekly #26.47: Slax is Back, Ubuntu Offers Surge Protection, New Office Suite,  Black Friday Deals for Linux Users and More](https://feed.itsfoss.com/link/24361/17529217/foss-weekly-26-47)
