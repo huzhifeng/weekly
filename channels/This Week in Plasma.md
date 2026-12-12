@@ -1,3 +1,4 @@
+- [This Week in Plasma: Tiling Animations and a Better Time Zone Chooser Map](https://blogs.kde.org/2026/12/12/this-week-in-plasma-tiling-animations-and-a-better-time-zone-chooser-map/)
 - [This Week in Plasma: Rearrange-able System Tray Icons](https://blogs.kde.org/2026/12/05/this-week-in-plasma-rearrange-able-system-tray-icons/)
 - [This Week in Plasma: Emoji On-Screen Keyboard](https://blogs.kde.org/2026/11/28/this-week-in-plasma-emoji-on-screen-keyboard/)
 - [This Week in Plasma: CJK Text Input and Performance](https://blogs.kde.org/2026/11/21/this-week-in-plasma-cjk-text-input-and-performance/)

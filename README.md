@@ -3,11 +3,23 @@
 ## 科技爱好者周刊
 - 2026/12/10 [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## 更好生活
+- 2026/12/12 [从 Apple Watch 到微信读书，我做了一款不一样的身心日志 App](https://quaily.com/jiayifun/p/building-meday) | [More](channels/%E6%9B%B4%E5%A5%BD%E7%94%9F%E6%B4%BB.md)
+
+## This Week in Plasma
+- 2026/12/12 [This Week in Plasma: Tiling Animations and a Better Time Zone Chooser Map](https://blogs.kde.org/2026/12/12/this-week-in-plasma-tiling-animations-and-a-better-time-zone-chooser-map/) | [More](channels/This%20Week%20in%20Plasma.md)
+
 ## GitHub Trending Weekly
-- 2026/12/11 [thesysdev/openui](https://github.com/thesysdev/openui) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/12 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/11 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/12 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## Web Review
+- 2026/12/11 [Web Review, Week 2026-50](https://ervin.ipsquad.net/blog/2026/12/11/web-review-week-2026-50/) | [More](channels/Web%20Review.md)
+
+## Self-Host Weekly
+- 2026/12/11 [Self-Host Weekly (11 December 2026)](https://selfh.st/weekly/2026-12-11/) | [More](channels/Self-Host%20Weekly.md)
 
 ## 科技創業週報
 - 2026/12/10 [科技創業週報 #562：當語音辨識 AI 可以在個人裝置上運作，哪些產品值得重新設計？](https://blog.starrocket.io/posts/newsletter-2026-12-09/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
@@ -33,6 +45,9 @@
 ## 潮流周刊
 - 2026/12/07 [第293期 - 西溪水杉](https://weekly.tw93.fun/posts/293/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
 
+## CDT周报
+- 2026/12/07 [【CDT周报】第293期：重生尚未批准，逆袭已被禁止](https://chinadigitaltimes.net/chinese/734732.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
+
 ## 一周杂记
 - 2026/12/07 [一周杂记 in Week 1 Dec 2026](http://kingsamchen.github.io/2026/12/07/weekly-2026-dec-1/) | [More](channels/%E4%B8%80%E5%91%A8%E6%9D%82%E8%AE%B0.md)
 
@@ -47,15 +62,6 @@
 
 ## This Week in GNOME
 - 2026/12/05 [#277 Exclusive Arrows](https://thisweek.gnome.org/posts/2026/12/twig-277/) | [More](channels/This%20Week%20in%20GNOME.md)
-
-## This Week in Plasma
-- 2026/12/05 [This Week in Plasma: Rearrange-able System Tray Icons](https://blogs.kde.org/2026/12/05/this-week-in-plasma-rearrange-able-system-tray-icons/) | [More](channels/This%20Week%20in%20Plasma.md)
-
-## Web Review
-- 2026/12/04 [Web Review, Week 2026-49](https://ervin.ipsquad.net/blog/2026/12/04/web-review-week-2026-49/) | [More](channels/Web%20Review.md)
-
-## Self-Host Weekly
-- 2026/12/04 [Self-Host Weekly (4 December 2026)](https://selfh.st/weekly/2026-12-04/) | [More](channels/Self-Host%20Weekly.md)
 
 ## 视野修炼
 - 2026/11/30 [视野修炼第139期 | AI 不会让时间变多](https://sugarat.top/weekly/2026-11-30.html) | [More](channels/%E8%A7%86%E9%87%8E%E4%BF%AE%E7%82%BC.md)
@@ -74,9 +80,6 @@
 
 ## GitHub一周热点汇总
 - 2026/11/20 [GitHub一周热点第139期](https://itcoffee66.github.io/githubweekly/139.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
-
-## 更好生活
-- 2026/11/14 [10 月小结｜独立开发产品有人付费了，然后呢？](https://quaily.com/jiayifun/p/2026-10-monthly-review) | [More](channels/%E6%9B%B4%E5%A5%BD%E7%94%9F%E6%B4%BB.md)
 
 ## 拾月通讯
 - 2026/11/08 [2026年第45周](https://www.skyue.com/26110822.html) | [More](channels/%E6%8B%BE%E6%9C%88%E9%80%9A%E8%AE%AF.md)
