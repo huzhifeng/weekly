@@ -3,17 +3,20 @@
 ## 科技爱好者周刊
 - 2026/12/10 [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## V2EX 周报
+- 2026/12/13 [✨ V2EX 周报 本周热门主题及高赞回复 12.05-12.11](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
+
+## GitHub Trending Weekly
+- 2026/12/13 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [More](channels/GitHub%20Trending%20Weekly.md)
+
+## GitHub Trending Monthly
+- 2026/12/13 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
 ## 更好生活
 - 2026/12/12 [从 Apple Watch 到微信读书，我做了一款不一样的身心日志 App](https://quaily.com/jiayifun/p/building-meday) | [More](channels/%E6%9B%B4%E5%A5%BD%E7%94%9F%E6%B4%BB.md)
 
 ## This Week in Plasma
 - 2026/12/12 [This Week in Plasma: Tiling Animations and a Better Time Zone Chooser Map](https://blogs.kde.org/2026/12/12/this-week-in-plasma-tiling-animations-and-a-better-time-zone-chooser-map/) | [More](channels/This%20Week%20in%20Plasma.md)
-
-## GitHub Trending Weekly
-- 2026/12/12 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [More](channels/GitHub%20Trending%20Weekly.md)
-
-## GitHub Trending Monthly
-- 2026/12/12 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
 
 ## Web Review
 - 2026/12/11 [Web Review, Week 2026-50](https://ervin.ipsquad.net/blog/2026/12/11/web-review-week-2026-50/) | [More](channels/Web%20Review.md)
@@ -56,9 +59,6 @@
 
 ## zdyxry Weekly Issue
 - 2026/12/06 [Weekly Issue-《出远门》](https://zdyxry.github.io/2026/12/06/Weekly-Issue-Far-from-Home/) | [More](channels/zdyxry%20Weekly%20Issue.md)
-
-## V2EX 周报
-- 2026/12/06 [✨ V2EX 周报 本周热门主题及高赞回复 11.28-12.04](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
 ## This Week in GNOME
 - 2026/12/05 [#277 Exclusive Arrows](https://thisweek.gnome.org/posts/2026/12/twig-277/) | [More](channels/This%20Week%20in%20GNOME.md)
