@@ -3,14 +3,29 @@
 ## 科技爱好者周刊
 - 2026/12/10 [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## V2EX 周报
-- 2026/12/13 [✨ V2EX 周报 本周热门主题及高赞回复 12.05-12.11](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
+## 潮流周刊
+- 2026/12/14 [第294期 - 小自行车](https://weekly.tw93.fun/posts/294/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
+
+## DistroWatch Weekly
+- 2026/12/14 [DistroWatch Weekly, Issue 1203](https://distrowatch.com/weekly.php?issue=20261214) | [More](channels/DistroWatch%20Weekly.md)
 
 ## GitHub Trending Weekly
-- 2026/12/13 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/14 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/13 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/14 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## 视野修炼
+- 2026/12/13 [视野修炼第140期 | 给你的窗口堆满雪](https://sugarat.top/weekly/2026-12-13.html) | [More](channels/%E8%A7%86%E9%87%8E%E4%BF%AE%E7%82%BC.md)
+
+## zdyxry Weekly Issue
+- 2026/12/13 [Weekly Issue-《信号》](https://zdyxry.github.io/2026/12/13/Weekly-Issue-Signal/) | [More](channels/zdyxry%20Weekly%20Issue.md)
+
+## 9to5Linux Weekly Roundup
+- 2026/12/13 [9to5Linux Weekly Roundup: December 13th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-13th-2026) | [More](channels/9to5Linux%20Weekly%20Roundup.md)
+
+## V2EX 周报
+- 2026/12/13 [✨ V2EX 周报 本周热门主题及高赞回复 12.05-12.11](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
 ## 更好生活
 - 2026/12/12 [从 Apple Watch 到微信读书，我做了一款不一样的身心日志 App](https://quaily.com/jiayifun/p/building-meday) | [More](channels/%E6%9B%B4%E5%A5%BD%E7%94%9F%E6%B4%BB.md)
@@ -45,26 +60,14 @@
 ## Ubuntu Weekly Newsletter
 - 2026/12/08 [Ubuntu Weekly Newsletter Issue 974](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-974/92920) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
 
-## 潮流周刊
-- 2026/12/07 [第293期 - 西溪水杉](https://weekly.tw93.fun/posts/293/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
-
 ## CDT周报
 - 2026/12/07 [【CDT周报】第293期：重生尚未批准，逆袭已被禁止](https://chinadigitaltimes.net/chinese/734732.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
 
 ## 一周杂记
 - 2026/12/07 [一周杂记 in Week 1 Dec 2026](http://kingsamchen.github.io/2026/12/07/weekly-2026-dec-1/) | [More](channels/%E4%B8%80%E5%91%A8%E6%9D%82%E8%AE%B0.md)
 
-## DistroWatch Weekly
-- 2026/12/07 [DistroWatch Weekly, Issue 1202](https://distrowatch.com/weekly.php?issue=20261207) | [More](channels/DistroWatch%20Weekly.md)
-
-## zdyxry Weekly Issue
-- 2026/12/06 [Weekly Issue-《出远门》](https://zdyxry.github.io/2026/12/06/Weekly-Issue-Far-from-Home/) | [More](channels/zdyxry%20Weekly%20Issue.md)
-
 ## This Week in GNOME
 - 2026/12/05 [#277 Exclusive Arrows](https://thisweek.gnome.org/posts/2026/12/twig-277/) | [More](channels/This%20Week%20in%20GNOME.md)
-
-## 视野修炼
-- 2026/11/30 [视野修炼第139期 | AI 不会让时间变多](https://sugarat.top/weekly/2026-11-30.html) | [More](channels/%E8%A7%86%E9%87%8E%E4%BF%AE%E7%82%BC.md)
 
 ## 胡言乱语
 - 2026/11/30 [20261130的胡言乱语](https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | [More](channels/%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD.md)

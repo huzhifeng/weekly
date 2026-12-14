@@ -1,3 +1,5 @@
+- [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
+- [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 - [jesdga95/basalt](https://github.com/jesdga95/basalt)
 - [thesysdev/openui](https://github.com/thesysdev/openui)
