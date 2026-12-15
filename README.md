@@ -3,17 +3,26 @@
 ## 科技爱好者周刊
 - 2026/12/10 [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## 有个问题
+- 2026/12/15 [如何理解资源？｜人间松弛指南](https://newsletter.emmmme.com/p/how-to-understand-resources-human-relaxation-guide) | [More](channels/%E6%9C%89%E4%B8%AA%E9%97%AE%E9%A2%98.md)
+
+## GitHub Trending Weekly
+- 2026/12/15 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [More](channels/GitHub%20Trending%20Weekly.md)
+
+## GitHub Trending Monthly
+- 2026/12/15 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
 ## 潮流周刊
 - 2026/12/14 [第294期 - 小自行车](https://weekly.tw93.fun/posts/294/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
+
+## 一周杂记
+- 2026/12/14 [一周杂记 in Week 2 Dec 2026](http://kingsamchen.github.io/2026/12/14/weekly-2026-dec-2/) | [More](channels/%E4%B8%80%E5%91%A8%E6%9D%82%E8%AE%B0.md)
 
 ## DistroWatch Weekly
 - 2026/12/14 [DistroWatch Weekly, Issue 1203](https://distrowatch.com/weekly.php?issue=20261214) | [More](channels/DistroWatch%20Weekly.md)
 
-## GitHub Trending Weekly
-- 2026/12/14 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [More](channels/GitHub%20Trending%20Weekly.md)
-
-## GitHub Trending Monthly
-- 2026/12/14 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+## Ubuntu Weekly Newsletter
+- 2026/12/14 [Ubuntu Weekly Newsletter Issue 975](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-975/93187) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
 
 ## 视野修炼
 - 2026/12/13 [视野修炼第140期 | 给你的窗口堆满雪](https://sugarat.top/weekly/2026-12-13.html) | [More](channels/%E8%A7%86%E9%87%8E%E4%BF%AE%E7%82%BC.md)
@@ -57,14 +66,8 @@
 ## AIGC Weekly
 - 2026/12/08 [AIGC Weekly #200](https://quaily.com/op7418/p/aigc-weekly-two-hundred) | [More](channels/AIGC%20Weekly.md)
 
-## Ubuntu Weekly Newsletter
-- 2026/12/08 [Ubuntu Weekly Newsletter Issue 974](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-974/92920) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
-
 ## CDT周报
 - 2026/12/07 [【CDT周报】第293期：重生尚未批准，逆袭已被禁止](https://chinadigitaltimes.net/chinese/734732.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
-
-## 一周杂记
-- 2026/12/07 [一周杂记 in Week 1 Dec 2026](http://kingsamchen.github.io/2026/12/07/weekly-2026-dec-1/) | [More](channels/%E4%B8%80%E5%91%A8%E6%9D%82%E8%AE%B0.md)
 
 ## This Week in GNOME
 - 2026/12/05 [#277 Exclusive Arrows](https://thisweek.gnome.org/posts/2026/12/twig-277/) | [More](channels/This%20Week%20in%20GNOME.md)
@@ -77,9 +80,6 @@
 
 ## 二丫讲梵学习周刊
 - 2026/11/26 [学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/) | [More](channels/%E4%BA%8C%E4%B8%AB%E8%AE%B2%E6%A2%B5%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%88%8A.md)
-
-## 有个问题
-- 2026/11/25 [如何理解原始积累？｜人间松弛指南](https://newsletter.emmmme.com/p/how-to-understand-primitive-accumulation-relaxation-guide) | [More](channels/%E6%9C%89%E4%B8%AA%E9%97%AE%E9%A2%98.md)
 
 ## GitHub一周热点汇总
 - 2026/11/20 [GitHub一周热点第139期](https://itcoffee66.github.io/githubweekly/139.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)

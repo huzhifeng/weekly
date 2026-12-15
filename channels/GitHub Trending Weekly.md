@@ -1,3 +1,4 @@
+- [mksglu/context-mode](https://github.com/mksglu/context-mode)
 - [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
