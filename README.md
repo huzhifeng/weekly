@@ -3,14 +3,20 @@
 ## 科技爱好者周刊
 - 2026/12/10 [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## 偷懒爱好者周刊
+- 2026/12/16 [第211期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/16/第211期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
+
+## GitHub Trending Weekly
+- 2026/12/16 [mksglu/context-mode](https://github.com/mksglu/context-mode) | [More](channels/GitHub%20Trending%20Weekly.md)
+
+## GitHub Trending Monthly
+- 2026/12/16 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
 ## 有个问题
 - 2026/12/15 [如何理解资源？｜人间松弛指南](https://newsletter.emmmme.com/p/how-to-understand-resources-human-relaxation-guide) | [More](channels/%E6%9C%89%E4%B8%AA%E9%97%AE%E9%A2%98.md)
 
-## GitHub Trending Weekly
-- 2026/12/15 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [More](channels/GitHub%20Trending%20Weekly.md)
-
-## GitHub Trending Monthly
-- 2026/12/15 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+## AIGC Weekly
+- 2026/12/15 [AIGC Weekly #201](https://quaily.com/op7418/p/aigc-weekly-two-oh-one) | [More](channels/AIGC%20Weekly.md)
 
 ## 潮流周刊
 - 2026/12/14 [第294期 - 小自行车](https://weekly.tw93.fun/posts/294/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
@@ -56,15 +62,6 @@
 
 ## LWN.net Weekly Edition
 - 2026/12/10 [LWN.net Weekly Edition for December 10, 2026](https://lwn.net/Articles/1111140/) | [More](channels/LWN.net%20Weekly%20Edition.md)
-
-## FOSS Weekly
-- 2026/12/10 [FOSS Weekly #26.50: New MiniOS Review, Ashy and Velocitty Terminals, Local AI Series, Zorin OS 18.2 and More](https://feed.itsfoss.com/link/24361/17567211/foss-weekly-26-50) | [More](channels/FOSS%20Weekly.md)
-
-## 偷懒爱好者周刊
-- 2026/12/09 [第210期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/09/第210期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
-
-## AIGC Weekly
-- 2026/12/08 [AIGC Weekly #200](https://quaily.com/op7418/p/aigc-weekly-two-hundred) | [More](channels/AIGC%20Weekly.md)
 
 ## CDT周报
 - 2026/12/07 [【CDT周报】第293期：重生尚未批准，逆袭已被禁止](https://chinadigitaltimes.net/chinese/734732.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
