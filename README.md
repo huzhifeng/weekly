@@ -3,14 +3,20 @@
 ## 科技爱好者周刊
 - 2026/12/10 [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## 偷懒爱好者周刊
-- 2026/12/16 [第211期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/16/第211期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
+## CDT周报
+- 2026/12/17 [【CDT周报】第294期：中国真正的调查记者在BBC？](https://chinadigitaltimes.net/chinese/735055.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
+
+## LWN.net Weekly Edition
+- 2026/12/17 [LWN.net Weekly Edition for December 17, 2026](https://lwn.net/Articles/1112856/) | [More](channels/LWN.net%20Weekly%20Edition.md)
 
 ## GitHub Trending Weekly
-- 2026/12/16 [mksglu/context-mode](https://github.com/mksglu/context-mode) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/17 [mksglu/context-mode](https://github.com/mksglu/context-mode) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/16 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/17 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## 偷懒爱好者周刊
+- 2026/12/16 [第211期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/16/第211期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## 有个问题
 - 2026/12/15 [如何理解资源？｜人间松弛指南](https://newsletter.emmmme.com/p/how-to-understand-resources-human-relaxation-guide) | [More](channels/%E6%9C%89%E4%B8%AA%E9%97%AE%E9%A2%98.md)
@@ -59,12 +65,6 @@
 
 ## 试行错误
 - 2026/12/10 [Mac 外接屏的音量键是废的，但我把它救活了｜NL170](https://quaily.com/shixingcuowu/p/mac-external-display-volume-key-revived-nl170) | [More](channels/%E8%AF%95%E8%A1%8C%E9%94%99%E8%AF%AF.md)
-
-## LWN.net Weekly Edition
-- 2026/12/10 [LWN.net Weekly Edition for December 10, 2026](https://lwn.net/Articles/1111140/) | [More](channels/LWN.net%20Weekly%20Edition.md)
-
-## CDT周报
-- 2026/12/07 [【CDT周报】第293期：重生尚未批准，逆袭已被禁止](https://chinadigitaltimes.net/chinese/734732.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
 
 ## This Week in GNOME
 - 2026/12/05 [#277 Exclusive Arrows](https://thisweek.gnome.org/posts/2026/12/twig-277/) | [More](channels/This%20Week%20in%20GNOME.md)

@@ -1,3 +1,4 @@
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
