@@ -1,7 +1,16 @@
 # 周刊
 
 ## 科技爱好者周刊
-- 2026/12/10 [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
+- 2026/12/18 [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
+
+## GitHub Trending Weekly
+- 2026/12/18 [mksglu/context-mode](https://github.com/mksglu/context-mode) | [More](channels/GitHub%20Trending%20Weekly.md)
+
+## GitHub Trending Monthly
+- 2026/12/18 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## 科技創業週報
+- 2026/12/17 [科技創業週報 #563：採收番茄的機器人，為什麼需要到不同農場重新接受考驗？](https://blog.starrocket.io/posts/%e7%a7%91%e6%8a%80%e5%89%b5%e6%a5%ad%e9%80%b1%e5%a0%b1-563%ef%bc%9a%e6%8e%a1%e6%94%b6%e7%95%aa%e8%8c%84%e7%9a%84%e6%a9%9f%e5%99%a8%e4%ba%ba%ef%bc%8c%e7%82%ba%e4%bb%80%e9%ba%bc%e9%9c%80%e8%a6%81/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
 
 ## CDT周报
 - 2026/12/17 [【CDT周报】第294期：中国真正的调查记者在BBC？](https://chinadigitaltimes.net/chinese/735055.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
@@ -9,11 +18,8 @@
 ## LWN.net Weekly Edition
 - 2026/12/17 [LWN.net Weekly Edition for December 17, 2026](https://lwn.net/Articles/1112856/) | [More](channels/LWN.net%20Weekly%20Edition.md)
 
-## GitHub Trending Weekly
-- 2026/12/17 [mksglu/context-mode](https://github.com/mksglu/context-mode) | [More](channels/GitHub%20Trending%20Weekly.md)
-
-## GitHub Trending Monthly
-- 2026/12/17 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+## FOSS Weekly
+- 2026/12/17 [FOSS Weekly #26.51: Mint 27 Release, New RubyOS, VAUR, Slax Encryption, SSH Config and Lots of Christmas Wishes](https://feed.itsfoss.com/link/24361/17571689/foss-weekly-26-51) | [More](channels/FOSS%20Weekly.md)
 
 ## 偷懒爱好者周刊
 - 2026/12/16 [第211期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/16/第211期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
@@ -42,9 +48,6 @@
 ## zdyxry Weekly Issue
 - 2026/12/13 [Weekly Issue-《信号》](https://zdyxry.github.io/2026/12/13/Weekly-Issue-Signal/) | [More](channels/zdyxry%20Weekly%20Issue.md)
 
-## 9to5Linux Weekly Roundup
-- 2026/12/13 [9to5Linux Weekly Roundup: December 13th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-13th-2026) | [More](channels/9to5Linux%20Weekly%20Roundup.md)
-
 ## V2EX 周报
 - 2026/12/13 [✨ V2EX 周报 本周热门主题及高赞回复 12.05-12.11](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
@@ -59,9 +62,6 @@
 
 ## Self-Host Weekly
 - 2026/12/11 [Self-Host Weekly (11 December 2026)](https://selfh.st/weekly/2026-12-11/) | [More](channels/Self-Host%20Weekly.md)
-
-## 科技創業週報
-- 2026/12/10 [科技創業週報 #562：當語音辨識 AI 可以在個人裝置上運作，哪些產品值得重新設計？](https://blog.starrocket.io/posts/newsletter-2026-12-09/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
 
 ## 试行错误
 - 2026/12/10 [Mac 外接屏的音量键是废的，但我把它救活了｜NL170](https://quaily.com/shixingcuowu/p/mac-external-display-volume-key-revived-nl170) | [More](channels/%E8%AF%95%E8%A1%8C%E9%94%99%E8%AF%AF.md)
