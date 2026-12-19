@@ -3,11 +3,23 @@
 ## 科技爱好者周刊
 - 2026/12/18 [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## This Week in Plasma
+- 2026/12/19 [This Week in Plasma: End-of-Year Goodies](https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/) | [More](channels/This%20Week%20in%20Plasma.md)
+
 ## GitHub Trending Weekly
-- 2026/12/18 [mksglu/context-mode](https://github.com/mksglu/context-mode) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/19 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/18 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/19 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## Web Review
+- 2026/12/18 [Web Review, Week 2026-51](https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/) | [More](channels/Web%20Review.md)
+
+## This Week in GNOME
+- 2026/12/18 [#278 Always Open](https://thisweek.gnome.org/posts/2026/12/twig-278/) | [More](channels/This%20Week%20in%20GNOME.md)
+
+## Self-Host Weekly
+- 2026/12/18 [Self-Host Weekly (18 December 2026)](https://selfh.st/weekly/2026-12-18/) | [More](channels/Self-Host%20Weekly.md)
 
 ## 科技創業週報
 - 2026/12/17 [科技創業週報 #563：採收番茄的機器人，為什麼需要到不同農場重新接受考驗？](https://blog.starrocket.io/posts/%e7%a7%91%e6%8a%80%e5%89%b5%e6%a5%ad%e9%80%b1%e5%a0%b1-563%ef%bc%9a%e6%8e%a1%e6%94%b6%e7%95%aa%e8%8c%84%e7%9a%84%e6%a9%9f%e5%99%a8%e4%ba%ba%ef%bc%8c%e7%82%ba%e4%bb%80%e9%ba%bc%e9%9c%80%e8%a6%81/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
@@ -54,20 +66,8 @@
 ## 更好生活
 - 2026/12/12 [从 Apple Watch 到微信读书，我做了一款不一样的身心日志 App](https://quaily.com/jiayifun/p/building-meday) | [More](channels/%E6%9B%B4%E5%A5%BD%E7%94%9F%E6%B4%BB.md)
 
-## This Week in Plasma
-- 2026/12/12 [This Week in Plasma: Tiling Animations and a Better Time Zone Chooser Map](https://blogs.kde.org/2026/12/12/this-week-in-plasma-tiling-animations-and-a-better-time-zone-chooser-map/) | [More](channels/This%20Week%20in%20Plasma.md)
-
-## Web Review
-- 2026/12/11 [Web Review, Week 2026-50](https://ervin.ipsquad.net/blog/2026/12/11/web-review-week-2026-50/) | [More](channels/Web%20Review.md)
-
-## Self-Host Weekly
-- 2026/12/11 [Self-Host Weekly (11 December 2026)](https://selfh.st/weekly/2026-12-11/) | [More](channels/Self-Host%20Weekly.md)
-
 ## 试行错误
 - 2026/12/10 [Mac 外接屏的音量键是废的，但我把它救活了｜NL170](https://quaily.com/shixingcuowu/p/mac-external-display-volume-key-revived-nl170) | [More](channels/%E8%AF%95%E8%A1%8C%E9%94%99%E8%AF%AF.md)
-
-## This Week in GNOME
-- 2026/12/05 [#277 Exclusive Arrows](https://thisweek.gnome.org/posts/2026/12/twig-277/) | [More](channels/This%20Week%20in%20GNOME.md)
 
 ## 胡言乱语
 - 2026/11/30 [20261130的胡言乱语](https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | [More](channels/%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD.md)

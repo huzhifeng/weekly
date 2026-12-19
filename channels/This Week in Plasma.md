@@ -1,3 +1,4 @@
+- [This Week in Plasma: End-of-Year Goodies](https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/)
 - [This Week in Plasma: Tiling Animations and a Better Time Zone Chooser Map](https://blogs.kde.org/2026/12/12/this-week-in-plasma-tiling-animations-and-a-better-time-zone-chooser-map/)
 - [This Week in Plasma: Rearrange-able System Tray Icons](https://blogs.kde.org/2026/12/05/this-week-in-plasma-rearrange-able-system-tray-icons/)
 - [This Week in Plasma: Emoji On-Screen Keyboard](https://blogs.kde.org/2026/11/28/this-week-in-plasma-emoji-on-screen-keyboard/)
