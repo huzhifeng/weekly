@@ -1,3 +1,6 @@
+- [GitHub一周热点第142期](https://itcoffee66.github.io/githubweekly/142.html)
+- [GitHub一周热点第141期](https://itcoffee66.github.io/githubweekly/141.html)
+- [GitHub一周热点第140期](https://itcoffee66.github.io/githubweekly/140.html)
 - [GitHub一周热点第139期](https://itcoffee66.github.io/githubweekly/139.html)
 - [GitHub一周热点第138期](https://itcoffee66.github.io/githubweekly/138.html)
 - [GitHub一周热点第137期](https://itcoffee66.github.io/githubweekly/137.html)

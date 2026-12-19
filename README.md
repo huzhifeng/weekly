@@ -15,6 +15,9 @@
 ## Web Review
 - 2026/12/18 [Web Review, Week 2026-51](https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/) | [More](channels/Web%20Review.md)
 
+## GitHub一周热点汇总
+- 2026/12/18 [GitHub一周热点第142期](https://itcoffee66.github.io/githubweekly/142.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
+
 ## This Week in GNOME
 - 2026/12/18 [#278 Always Open](https://thisweek.gnome.org/posts/2026/12/twig-278/) | [More](channels/This%20Week%20in%20GNOME.md)
 
@@ -77,9 +80,6 @@
 
 ## 二丫讲梵学习周刊
 - 2026/11/26 [学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/) | [More](channels/%E4%BA%8C%E4%B8%AB%E8%AE%B2%E6%A2%B5%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%88%8A.md)
-
-## GitHub一周热点汇总
-- 2026/11/20 [GitHub一周热点第139期](https://itcoffee66.github.io/githubweekly/139.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
 
 ## 拾月通讯
 - 2026/11/08 [2026年第45周](https://www.skyue.com/26110822.html) | [More](channels/%E6%8B%BE%E6%9C%88%E9%80%9A%E8%AE%AF.md)
