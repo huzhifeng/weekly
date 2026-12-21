@@ -3,14 +3,26 @@
 ## 科技爱好者周刊
 - 2026/12/18 [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## This Week in Plasma
-- 2026/12/19 [This Week in Plasma: End-of-Year Goodies](https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/) | [More](channels/This%20Week%20in%20Plasma.md)
+## 潮流周刊
+- 2026/12/21 [第295期 - 年度美食](https://weekly.tw93.fun/posts/295/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
 
 ## GitHub Trending Weekly
-- 2026/12/19 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/21 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/19 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/21 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## 试行错误
+- 2026/12/20 [我们正在用AI，消灭一些尚未理解其价值的低效率｜2026 年度回顾｜NL171](https://quaily.com/shixingcuowu/p/ai-erasing-inefficiencies-we-havent-understood-nl171) | [More](channels/%E8%AF%95%E8%A1%8C%E9%94%99%E8%AF%AF.md)
+
+## 9to5Linux Weekly Roundup
+- 2026/12/20 [9to5Linux Weekly Roundup: December 20th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-20th-2026) | [More](channels/9to5Linux%20Weekly%20Roundup.md)
+
+## V2EX 周报
+- 2026/12/20 [✨ V2EX 周报 本周热门主题及高赞回复 12.12-12.18](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
+
+## This Week in Plasma
+- 2026/12/19 [This Week in Plasma: End-of-Year Goodies](https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/) | [More](channels/This%20Week%20in%20Plasma.md)
 
 ## Web Review
 - 2026/12/18 [Web Review, Week 2026-51](https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/) | [More](channels/Web%20Review.md)
@@ -45,9 +57,6 @@
 ## AIGC Weekly
 - 2026/12/15 [AIGC Weekly #201](https://quaily.com/op7418/p/aigc-weekly-two-oh-one) | [More](channels/AIGC%20Weekly.md)
 
-## 潮流周刊
-- 2026/12/14 [第294期 - 小自行车](https://weekly.tw93.fun/posts/294/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
-
 ## 一周杂记
 - 2026/12/14 [一周杂记 in Week 2 Dec 2026](http://kingsamchen.github.io/2026/12/14/weekly-2026-dec-2/) | [More](channels/%E4%B8%80%E5%91%A8%E6%9D%82%E8%AE%B0.md)
 
@@ -63,14 +72,8 @@
 ## zdyxry Weekly Issue
 - 2026/12/13 [Weekly Issue-《信号》](https://zdyxry.github.io/2026/12/13/Weekly-Issue-Signal/) | [More](channels/zdyxry%20Weekly%20Issue.md)
 
-## V2EX 周报
-- 2026/12/13 [✨ V2EX 周报 本周热门主题及高赞回复 12.05-12.11](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
-
 ## 更好生活
 - 2026/12/12 [从 Apple Watch 到微信读书，我做了一款不一样的身心日志 App](https://quaily.com/jiayifun/p/building-meday) | [More](channels/%E6%9B%B4%E5%A5%BD%E7%94%9F%E6%B4%BB.md)
-
-## 试行错误
-- 2026/12/10 [Mac 外接屏的音量键是废的，但我把它救活了｜NL170](https://quaily.com/shixingcuowu/p/mac-external-display-volume-key-revived-nl170) | [More](channels/%E8%AF%95%E8%A1%8C%E9%94%99%E8%AF%AF.md)
 
 ## 胡言乱语
 - 2026/11/30 [20261130的胡言乱语](https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | [More](channels/%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD.md)
