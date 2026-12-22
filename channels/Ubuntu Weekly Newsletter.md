@@ -1,3 +1,4 @@
+- [Ubuntu Weekly Newsletter Issue 976](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-976/93496)
 - [Ubuntu Weekly Newsletter Issue 975](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-975/93187)
 - [Ubuntu Weekly Newsletter Issue 974](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-974/92920)
 - [Ubuntu Weekly Newsletter Issue 973](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-973/92627)
