@@ -1,3 +1,4 @@
+- [AIGC Weekly #202](https://quaily.com/op7418/p/aigc-weekly-dcmxvlma)
 - [AIGC Weekly #201](https://quaily.com/op7418/p/aigc-weekly-two-oh-one)
 - [AIGC Weekly #200](https://quaily.com/op7418/p/aigc-weekly-two-hundred)
 - [AIGC Weekly #199](https://quaily.com/op7418/p/aigc-weekly-mbdduwl9)

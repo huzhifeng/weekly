@@ -4,10 +4,13 @@
 - 2026/12/18 [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## GitHub Trending Weekly
-- 2026/12/22 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/23 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/22 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/23 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## AIGC Weekly
+- 2026/12/22 [AIGC Weekly #202](https://quaily.com/op7418/p/aigc-weekly-dcmxvlma) | [More](channels/AIGC%20Weekly.md)
 
 ## 潮流周刊
 - 2026/12/21 [第295期 - 年度美食](https://weekly.tw93.fun/posts/295/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
@@ -62,9 +65,6 @@
 
 ## 有个问题
 - 2026/12/15 [如何理解资源？｜人间松弛指南](https://newsletter.emmmme.com/p/how-to-understand-resources-human-relaxation-guide) | [More](channels/%E6%9C%89%E4%B8%AA%E9%97%AE%E9%A2%98.md)
-
-## AIGC Weekly
-- 2026/12/15 [AIGC Weekly #201](https://quaily.com/op7418/p/aigc-weekly-two-oh-one) | [More](channels/AIGC%20Weekly.md)
 
 ## 视野修炼
 - 2026/12/13 [视野修炼第140期 | 给你的窗口堆满雪](https://sugarat.top/weekly/2026-12-13.html) | [More](channels/%E8%A7%86%E9%87%8E%E4%BF%AE%E7%82%BC.md)

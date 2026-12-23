@@ -1,3 +1,4 @@
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 - [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 - [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 - [mksglu/context-mode](https://github.com/mksglu/context-mode)
