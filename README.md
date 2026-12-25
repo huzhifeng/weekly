@@ -1,13 +1,22 @@
 # 周刊
 
 ## 科技爱好者周刊
-- 2026/12/18 [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
+- 2026/12/25 [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## GitHub Trending Weekly
-- 2026/12/24 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/25 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/24 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/25 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## 科技創業週報
+- 2026/12/24 [科技創業週報 #564：已部署 8,000 多台清潔機器人，LionsBot 為什麼還要發展人形機器人？](https://blog.starrocket.io/posts/newsletter-2026-12-23/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
+
+## LWN.net Weekly Edition
+- 2026/12/24 [LWN.net Weekly Edition for December 24, 2026](https://lwn.net/Articles/1114481/) | [More](channels/LWN.net%20Weekly%20Edition.md)
+
+## FOSS Weekly
+- 2026/12/24 [FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff](https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52) | [More](channels/FOSS%20Weekly.md)
 
 ## 偷懒爱好者周刊
 - 2026/12/23 [第212期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/23/第212期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
@@ -39,6 +48,9 @@
 ## This Week in Plasma
 - 2026/12/19 [This Week in Plasma: End-of-Year Goodies](https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/) | [More](channels/This%20Week%20in%20Plasma.md)
 
+## Web Review
+- 2026/12/18 [Web Review, Week 2026-51](https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/) | [More](channels/Web%20Review.md)
+
 ## GitHub一周热点汇总
 - 2026/12/18 [GitHub一周热点第142期](https://itcoffee66.github.io/githubweekly/142.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
 
@@ -48,17 +60,8 @@
 ## Self-Host Weekly
 - 2026/12/18 [Self-Host Weekly (18 December 2026)](https://selfh.st/weekly/2026-12-18/) | [More](channels/Self-Host%20Weekly.md)
 
-## 科技創業週報
-- 2026/12/17 [科技創業週報 #563：採收番茄的機器人，為什麼需要到不同農場重新接受考驗？](https://blog.starrocket.io/posts/newsletter-2026-12-16/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
-
 ## CDT周报
 - 2026/12/17 [【CDT周报】第294期：中国真正的调查记者在BBC？](https://chinadigitaltimes.net/chinese/735055.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
-
-## LWN.net Weekly Edition
-- 2026/12/17 [LWN.net Weekly Edition for December 17, 2026](https://lwn.net/Articles/1112856/) | [More](channels/LWN.net%20Weekly%20Edition.md)
-
-## FOSS Weekly
-- 2026/12/17 [FOSS Weekly #26.51: Mint 27 Release, New RubyOS, VAUR, Slax Encryption, SSH Config and Lots of Christmas Wishes](https://feed.itsfoss.com/link/24361/17571689/foss-weekly-26-51) | [More](channels/FOSS%20Weekly.md)
 
 ## 有个问题
 - 2026/12/15 [如何理解资源？｜人间松弛指南](https://newsletter.emmmme.com/p/how-to-understand-resources-human-relaxation-guide) | [More](channels/%E6%9C%89%E4%B8%AA%E9%97%AE%E9%A2%98.md)

@@ -1,3 +1,4 @@
+- [FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff](https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52)
 - [FOSS Weekly #26.51: Mint 27 Release, New RubyOS, VAUR, Slax Encryption, SSH Config and Lots of Christmas Wishes](https://feed.itsfoss.com/link/24361/17571689/foss-weekly-26-51)
 - [FOSS Weekly #26.50: New MiniOS Review, Ashy and Velocitty Terminals, Local AI Series, Zorin OS 18.2 and More](https://feed.itsfoss.com/link/24361/17567211/foss-weekly-26-50)
 - [FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff](https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49)

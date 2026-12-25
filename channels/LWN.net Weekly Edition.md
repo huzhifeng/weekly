@@ -1,3 +1,4 @@
+- [LWN.net Weekly Edition for December 24, 2026](https://lwn.net/Articles/1114481/)
 - [LWN.net Weekly Edition for December 17, 2026](https://lwn.net/Articles/1112856/)
 - [LWN.net Weekly Edition for December 10, 2026](https://lwn.net/Articles/1111140/)
 - [LWN.net Weekly Edition for December 3, 2026](https://lwn.net/Articles/1108400/)
