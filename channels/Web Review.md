@@ -1,3 +1,4 @@
+- [Web Review, Week 2026-52, XMas edition](https://ervin.ipsquad.net/blog/2026/12/25/web-review-week-2026-52/)
 - [Web Review, Week 2026-51](https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/)
 - [Web Review, Week 2026-50](https://ervin.ipsquad.net/blog/2026/12/11/web-review-week-2026-50/)
 - [Web Review, Week 2026-49](https://ervin.ipsquad.net/blog/2026/12/04/web-review-week-2026-49/)

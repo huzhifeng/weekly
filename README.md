@@ -4,13 +4,19 @@
 - 2026/12/25 [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## GitHub Trending Weekly
-- 2026/12/25 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/26 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/25 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/26 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## Web Review
+- 2026/12/25 [Web Review, Week 2026-52, XMas edition](https://ervin.ipsquad.net/blog/2026/12/25/web-review-week-2026-52/) | [More](channels/Web%20Review.md)
 
 ## 科技創業週報
 - 2026/12/24 [科技創業週報 #564：已部署 8,000 多台清潔機器人，LionsBot 為什麼還要發展人形機器人？](https://blog.starrocket.io/posts/newsletter-2026-12-23/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
+
+## 二丫讲梵学习周刊
+- 2026/12/24 [学习周刊-总第293期-2026年第50周](https://wiki.eryajf.net/pages/102f96/) | [More](channels/%E4%BA%8C%E4%B8%AB%E8%AE%B2%E6%A2%B5%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%88%8A.md)
 
 ## LWN.net Weekly Edition
 - 2026/12/24 [LWN.net Weekly Edition for December 24, 2026](https://lwn.net/Articles/1114481/) | [More](channels/LWN.net%20Weekly%20Edition.md)
@@ -48,9 +54,6 @@
 ## This Week in Plasma
 - 2026/12/19 [This Week in Plasma: End-of-Year Goodies](https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/) | [More](channels/This%20Week%20in%20Plasma.md)
 
-## Web Review
-- 2026/12/18 [Web Review, Week 2026-51](https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/) | [More](channels/Web%20Review.md)
-
 ## GitHub一周热点汇总
 - 2026/12/18 [GitHub一周热点第142期](https://itcoffee66.github.io/githubweekly/142.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
 
@@ -77,9 +80,6 @@
 
 ## HelloGitHub
 - 2026/11/27 [HelloGitHub 第 128 期](https://hellogithub.com/periodical/volume/128) | [More](channels/HelloGitHub.md)
-
-## 二丫讲梵学习周刊
-- 2026/11/26 [学习周刊-总第291期-2026年第48周](https://wiki.eryajf.net/pages/fe434c/) | [More](channels/%E4%BA%8C%E4%B8%AB%E8%AE%B2%E6%A2%B5%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%88%8A.md)
 
 ## 拾月通讯
 - 2026/11/08 [2026年第45周](https://www.skyue.com/26110822.html) | [More](channels/%E6%8B%BE%E6%9C%88%E9%80%9A%E8%AE%AF.md)
