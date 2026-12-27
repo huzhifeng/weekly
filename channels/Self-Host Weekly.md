@@ -1,3 +1,4 @@
+- [Self-Host Weekly (26 December 2026)](https://selfh.st/weekly/2026-12-26/)
 - [Self-Host Weekly (18 December 2026)](https://selfh.st/weekly/2026-12-18/)
 - [Self-Host Weekly (11 December 2026)](https://selfh.st/weekly/2026-12-11/)
 - [Self-Host Weekly (4 December 2026)](https://selfh.st/weekly/2026-12-04/)

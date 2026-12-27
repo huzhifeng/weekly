@@ -1,3 +1,4 @@
+- [#279 Recorded Audio](https://thisweek.gnome.org/posts/2026/12/twig-279/)
 - [#278 Always Open](https://thisweek.gnome.org/posts/2026/12/twig-278/)
 - [#277 Exclusive Arrows](https://thisweek.gnome.org/posts/2026/12/twig-277/)
 - [#276 Enhanced Lifelines](https://thisweek.gnome.org/posts/2026/11/twig-276/)

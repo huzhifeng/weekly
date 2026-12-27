@@ -4,10 +4,16 @@
 - 2026/12/25 [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## GitHub Trending Weekly
-- 2026/12/26 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/27 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/26 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/27 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## This Week in GNOME
+- 2026/12/26 [#279 Recorded Audio](https://thisweek.gnome.org/posts/2026/12/twig-279/) | [More](channels/This%20Week%20in%20GNOME.md)
+
+## Self-Host Weekly
+- 2026/12/26 [Self-Host Weekly (26 December 2026)](https://selfh.st/weekly/2026-12-26/) | [More](channels/Self-Host%20Weekly.md)
 
 ## Web Review
 - 2026/12/25 [Web Review, Week 2026-52, XMas edition](https://ervin.ipsquad.net/blog/2026/12/25/web-review-week-2026-52/) | [More](channels/Web%20Review.md)
@@ -56,12 +62,6 @@
 
 ## GitHub一周热点汇总
 - 2026/12/18 [GitHub一周热点第142期](https://itcoffee66.github.io/githubweekly/142.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
-
-## This Week in GNOME
-- 2026/12/18 [#278 Always Open](https://thisweek.gnome.org/posts/2026/12/twig-278/) | [More](channels/This%20Week%20in%20GNOME.md)
-
-## Self-Host Weekly
-- 2026/12/18 [Self-Host Weekly (18 December 2026)](https://selfh.st/weekly/2026-12-18/) | [More](channels/Self-Host%20Weekly.md)
 
 ## CDT周报
 - 2026/12/17 [【CDT周报】第294期：中国真正的调查记者在BBC？](https://chinadigitaltimes.net/chinese/735055.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
