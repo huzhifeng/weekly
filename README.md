@@ -3,11 +3,20 @@
 ## 科技爱好者周刊
 - 2026/12/25 [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## HelloGitHub
+- 2026/12/28 [HelloGitHub 第 129 期](https://hellogithub.com/periodical/volume/129) | [More](channels/HelloGitHub.md)
+
 ## GitHub Trending Weekly
-- 2026/12/27 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2026/12/28 [google/GNM](https://github.com/google/GNM) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/27 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2026/12/28 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## 9to5Linux Weekly Roundup
+- 2026/12/27 [9to5Linux Weekly Roundup: December 27th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-27th-2026) | [More](channels/9to5Linux%20Weekly%20Roundup.md)
+
+## V2EX 周报
+- 2026/12/27 [✨ V2EX 周报 本周热门主题及高赞回复 12.19-12.25](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
 ## This Week in GNOME
 - 2026/12/26 [#279 Recorded Audio](https://thisweek.gnome.org/posts/2026/12/twig-279/) | [More](channels/This%20Week%20in%20GNOME.md)
@@ -54,9 +63,6 @@
 ## zdyxry Weekly Issue
 - 2026/12/20 [Weekly Issue-《消逝的韩光》](https://zdyxry.github.io/2026/12/20/Weekly-Issue-TBD/) | [More](channels/zdyxry%20Weekly%20Issue.md)
 
-## V2EX 周报
-- 2026/12/20 [✨ V2EX 周报 本周热门主题及高赞回复 12.12-12.18](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
-
 ## This Week in Plasma
 - 2026/12/19 [This Week in Plasma: End-of-Year Goodies](https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/) | [More](channels/This%20Week%20in%20Plasma.md)
 
@@ -77,9 +83,6 @@
 
 ## 胡言乱语
 - 2026/11/30 [20261130的胡言乱语](https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/) | [More](channels/%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD.md)
-
-## HelloGitHub
-- 2026/11/27 [HelloGitHub 第 128 期](https://hellogithub.com/periodical/volume/128) | [More](channels/HelloGitHub.md)
 
 ## 拾月通讯
 - 2026/11/08 [2026年第45周](https://www.skyue.com/26110822.html) | [More](channels/%E6%8B%BE%E6%9C%88%E9%80%9A%E8%AE%AF.md)

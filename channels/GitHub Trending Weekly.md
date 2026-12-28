@@ -1,3 +1,5 @@
+- [google/GNM](https://github.com/google/GNM)
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 - [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 - [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 - [fastrepl/anarlog](https://github.com/fastrepl/anarlog)

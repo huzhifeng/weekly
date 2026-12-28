@@ -1,3 +1,4 @@
+- [HelloGitHub 第 129 期](https://hellogithub.com/periodical/volume/129)
 - [HelloGitHub 第 128 期](https://hellogithub.com/periodical/volume/128)
 - [HelloGitHub 第 127 期](https://hellogithub.com/periodical/volume/127)
 - [HelloGitHub 第 126 期](https://hellogithub.com/periodical/volume/126)
