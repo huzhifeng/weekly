@@ -1,3 +1,4 @@
+- [【CDT周报】第295期：社会从来没有正反馈，日子真的没有盼头](https://chinadigitaltimes.net/chinese/735402.html)
 - [【CDT周报】第294期：中国真正的调查记者在BBC？](https://chinadigitaltimes.net/chinese/735055.html)
 - [【CDT周报】第293期：重生尚未批准，逆袭已被禁止](https://chinadigitaltimes.net/chinese/734732.html)
 - [【CDT周报】第292期：希望有一天，我们所有人都不再生活在恐惧之中](https://chinadigitaltimes.net/chinese/734435.html)

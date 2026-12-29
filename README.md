@@ -3,14 +3,23 @@
 ## 科技爱好者周刊
 - 2026/12/25 [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## CDT周报
+- 2026/12/29 [【CDT周报】第295期：社会从来没有正反馈，日子真的没有盼头](https://chinadigitaltimes.net/chinese/735402.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
+
+## GitHub Trending Weekly
+- 2026/12/29 [google/GNM](https://github.com/google/GNM) | [More](channels/GitHub%20Trending%20Weekly.md)
+
+## GitHub Trending Monthly
+- 2026/12/29 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+
 ## HelloGitHub
 - 2026/12/28 [HelloGitHub 第 129 期](https://hellogithub.com/periodical/volume/129) | [More](channels/HelloGitHub.md)
 
-## GitHub Trending Weekly
-- 2026/12/28 [google/GNM](https://github.com/google/GNM) | [More](channels/GitHub%20Trending%20Weekly.md)
+## Ubuntu Weekly Newsletter
+- 2026/12/28 [Ubuntu Weekly Newsletter Issue 977](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-977/93699) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
 
-## GitHub Trending Monthly
-- 2026/12/28 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [More](channels/GitHub%20Trending%20Monthly.md)
+## zdyxry Weekly Issue
+- 2026/12/27 [Weekly Issue-《局外人》](https://zdyxry.github.io/2026/12/27/Weekly-Issue-The-Stranger/) | [More](channels/zdyxry%20Weekly%20Issue.md)
 
 ## 9to5Linux Weekly Roundup
 - 2026/12/27 [9to5Linux Weekly Roundup: December 27th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-27th-2026) | [More](channels/9to5Linux%20Weekly%20Roundup.md)
@@ -26,6 +35,9 @@
 
 ## Web Review
 - 2026/12/25 [Web Review, Week 2026-52, XMas edition](https://ervin.ipsquad.net/blog/2026/12/25/web-review-week-2026-52/) | [More](channels/Web%20Review.md)
+
+## GitHub一周热点汇总
+- 2026/12/25 [GitHub一周热点第143期](https://itcoffee66.github.io/githubweekly/143.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
 
 ## 科技創業週報
 - 2026/12/24 [科技創業週報 #564：已部署 8,000 多台清潔機器人，LionsBot 為什麼還要發展人形機器人？](https://blog.starrocket.io/posts/newsletter-2026-12-23/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
@@ -54,23 +66,11 @@
 ## DistroWatch Weekly
 - 2026/12/21 [DistroWatch Weekly, Issue 1204](https://distrowatch.com/weekly.php?issue=20261221) | [More](channels/DistroWatch%20Weekly.md)
 
-## Ubuntu Weekly Newsletter
-- 2026/12/21 [Ubuntu Weekly Newsletter Issue 976](https://discourse.ubuntu.com/t/ubuntu-weekly-newsletter-issue-976/93496) | [More](channels/Ubuntu%20Weekly%20Newsletter.md)
-
 ## 试行错误
 - 2026/12/20 [我们正在用AI，消灭一些尚未理解其价值的低效率｜2026 年度回顾｜NL171](https://quaily.com/shixingcuowu/p/ai-erasing-inefficiencies-we-havent-understood-nl171) | [More](channels/%E8%AF%95%E8%A1%8C%E9%94%99%E8%AF%AF.md)
 
-## zdyxry Weekly Issue
-- 2026/12/20 [Weekly Issue-《消逝的韩光》](https://zdyxry.github.io/2026/12/20/Weekly-Issue-TBD/) | [More](channels/zdyxry%20Weekly%20Issue.md)
-
 ## This Week in Plasma
 - 2026/12/19 [This Week in Plasma: End-of-Year Goodies](https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/) | [More](channels/This%20Week%20in%20Plasma.md)
-
-## GitHub一周热点汇总
-- 2026/12/18 [GitHub一周热点第142期](https://itcoffee66.github.io/githubweekly/142.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
-
-## CDT周报
-- 2026/12/17 [【CDT周报】第294期：中国真正的调查记者在BBC？](https://chinadigitaltimes.net/chinese/735055.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
 
 ## 有个问题
 - 2026/12/15 [如何理解资源？｜人间松弛指南](https://newsletter.emmmme.com/p/how-to-understand-resources-human-relaxation-guide) | [More](channels/%E6%9C%89%E4%B8%AA%E9%97%AE%E9%A2%98.md)
