@@ -1,3 +1,4 @@
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 - [jesdga95/basalt](https://github.com/jesdga95/basalt)
 - [openai/plugins](https://github.com/openai/plugins)

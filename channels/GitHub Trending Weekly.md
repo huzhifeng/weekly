@@ -1,3 +1,4 @@
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 - [google/GNM](https://github.com/google/GNM)
 - [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 - [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
