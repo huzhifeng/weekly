@@ -3,14 +3,17 @@
 ## 科技爱好者周刊
 - 2026/12/25 [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
+## GitHub Trending Weekly
+- 2026/12/31 [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [More](channels/GitHub%20Trending%20Weekly.md)
+
+## GitHub Trending Monthly
+- 2026/12/31 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Monthly.md)
+
 ## 偷懒爱好者周刊
 - 2026/12/30 [第213期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/30/第213期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
-## GitHub Trending Weekly
-- 2026/12/30 [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [More](channels/GitHub%20Trending%20Weekly.md)
-
-## GitHub Trending Monthly
-- 2026/12/30 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Monthly.md)
+## AIGC Weekly
+- 2026/12/30 [AIGC Weekly #203](https://quaily.com/op7418/p/aigc-weekly-n98mgtri) | [More](channels/AIGC%20Weekly.md)
 
 ## CDT周报
 - 2026/12/29 [【CDT周报】第295期：社会从来没有正反馈，日子真的没有盼头](https://chinadigitaltimes.net/chinese/735402.html) | [More](channels/CDT%E5%91%A8%E6%8A%A5.md)
@@ -56,9 +59,6 @@
 
 ## FOSS Weekly
 - 2026/12/24 [FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff](https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52) | [More](channels/FOSS%20Weekly.md)
-
-## AIGC Weekly
-- 2026/12/22 [AIGC Weekly #202](https://quaily.com/op7418/p/aigc-weekly-dcmxvlma) | [More](channels/AIGC%20Weekly.md)
 
 ## 潮流周刊
 - 2026/12/21 [第295期 - 年度美食](https://weekly.tw93.fun/posts/295/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)

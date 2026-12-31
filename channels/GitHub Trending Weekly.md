@@ -1,3 +1,4 @@
+- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 - [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 - [google/GNM](https://github.com/google/GNM)
 - [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
