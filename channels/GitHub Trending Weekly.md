@@ -1,3 +1,4 @@
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
 - [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 - [google/GNM](https://github.com/google/GNM)

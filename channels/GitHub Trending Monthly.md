@@ -1,3 +1,4 @@
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 - [google-gemini/demolab](https://github.com/google-gemini/demolab)
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot)

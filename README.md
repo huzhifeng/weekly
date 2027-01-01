@@ -4,10 +4,16 @@
 - 2026/12/25 [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## GitHub Trending Weekly
-- 2026/12/31 [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2027/01/01 [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2026/12/31 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2027/01/01 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## 科技創業週報
+- 2026/12/31 [科技創業週報 #565：電子零組件產業的 AI 商機，為什麼值得從技術銷售找起？](https://blog.starrocket.io/posts/%e7%a7%91%e6%8a%80%e5%89%b5%e6%a5%ad%e9%80%b1%e5%a0%b1-565%ef%bc%9a%e9%9b%bb%e5%ad%90%e9%9b%b6%e7%b5%84%e4%bb%b6%e7%94%a2%e6%a5%ad%e7%9a%84-ai-%e5%95%86%e6%a9%9f%ef%bc%8c%e7%82%ba%e4%bb%80%e9%ba%bc/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
+
+## FOSS Weekly
+- 2026/12/31 [FOSS Weekly #26.53: Man Pages Crisis, Best Distros, Linux and Android Apps in 2026, And Our First Linux Application](https://feed.itsfoss.com/link/24361/17579313/foss-weekly-26-53) | [More](channels/FOSS%20Weekly.md)
 
 ## 偷懒爱好者周刊
 - 2026/12/30 [第213期 偷懒爱好者周刊](https://aiznb.com/weekly/2026/12/30/第213期-偷懒爱好者周刊.html) | [More](channels/%E5%81%B7%E6%87%92%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
@@ -48,17 +54,11 @@
 ## GitHub一周热点汇总
 - 2026/12/25 [GitHub一周热点第143期](https://itcoffee66.github.io/githubweekly/143.html) | [More](channels/GitHub%E4%B8%80%E5%91%A8%E7%83%AD%E7%82%B9%E6%B1%87%E6%80%BB.md)
 
-## 科技創業週報
-- 2026/12/24 [科技創業週報 #564：已部署 8,000 多台清潔機器人，LionsBot 為什麼還要發展人形機器人？](https://blog.starrocket.io/posts/newsletter-2026-12-23/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
-
 ## 二丫讲梵学习周刊
 - 2026/12/24 [学习周刊-总第293期-2026年第50周](https://wiki.eryajf.net/pages/102f96/) | [More](channels/%E4%BA%8C%E4%B8%AB%E8%AE%B2%E6%A2%B5%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%88%8A.md)
 
 ## LWN.net Weekly Edition
 - 2026/12/24 [LWN.net Weekly Edition for December 24, 2026](https://lwn.net/Articles/1114481/) | [More](channels/LWN.net%20Weekly%20Edition.md)
-
-## FOSS Weekly
-- 2026/12/24 [FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff](https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52) | [More](channels/FOSS%20Weekly.md)
 
 ## 潮流周刊
 - 2026/12/21 [第295期 - 年度美食](https://weekly.tw93.fun/posts/295/) | [More](channels/%E6%BD%AE%E6%B5%81%E5%91%A8%E5%88%8A.md)
