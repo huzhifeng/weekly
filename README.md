@@ -4,10 +4,16 @@
 - 2026/12/25 [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) | [More](channels/%E7%A7%91%E6%8A%80%E7%88%B1%E5%A5%BD%E8%80%85%E5%91%A8%E5%88%8A.md)
 
 ## GitHub Trending Weekly
-- 2027/01/01 [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [More](channels/GitHub%20Trending%20Weekly.md)
+- 2027/01/02 [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [More](channels/GitHub%20Trending%20Weekly.md)
 
 ## GitHub Trending Monthly
-- 2027/01/01 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Monthly.md)
+- 2027/01/02 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [More](channels/GitHub%20Trending%20Monthly.md)
+
+## Taxodium
+- 2027/01/01 [Zine#61 - 讓生活慢下來一些、Internet Friends、高能動性](https://taxodium.ink/61.html) | [More](channels/Taxodium.md)
+
+## Self-Host Weekly
+- 2027/01/01 [Self-Host Weekly (1 January 2027)](https://selfh.st/weekly/2027-01-01/) | [More](channels/Self-Host%20Weekly.md)
 
 ## 科技創業週報
 - 2026/12/31 [科技創業週報 #565：電子零組件產業的 AI 商機，為什麼值得從技術銷售找起？](https://blog.starrocket.io/posts/%e7%a7%91%e6%8a%80%e5%89%b5%e6%a5%ad%e9%80%b1%e5%a0%b1-565%ef%bc%9a%e9%9b%bb%e5%ad%90%e9%9b%b6%e7%b5%84%e4%bb%b6%e7%94%a2%e6%a5%ad%e7%9a%84-ai-%e5%95%86%e6%a9%9f%ef%bc%8c%e7%82%ba%e4%bb%80%e9%ba%bc/) | [More](channels/%E7%A7%91%E6%8A%80%E5%89%B5%E6%A5%AD%E9%80%B1%E5%A0%B1.md)
@@ -36,17 +42,11 @@
 ## zdyxry Weekly Issue
 - 2026/12/27 [Weekly Issue-《局外人》](https://zdyxry.github.io/2026/12/27/Weekly-Issue-The-Stranger/) | [More](channels/zdyxry%20Weekly%20Issue.md)
 
-## 9to5Linux Weekly Roundup
-- 2026/12/27 [9to5Linux Weekly Roundup: December 27th, 2026](https://9to5linux.com/9to5linux-weekly-roundup-december-27th-2026) | [More](channels/9to5Linux%20Weekly%20Roundup.md)
-
 ## V2EX 周报
 - 2026/12/27 [✨ V2EX 周报 本周热门主题及高赞回复 12.19-12.25](https://v2ex.com/t/934841) | [More](channels/V2EX%20%E5%91%A8%E6%8A%A5.md)
 
 ## This Week in GNOME
 - 2026/12/26 [#279 Recorded Audio](https://thisweek.gnome.org/posts/2026/12/twig-279/) | [More](channels/This%20Week%20in%20GNOME.md)
-
-## Self-Host Weekly
-- 2026/12/26 [Self-Host Weekly (26 December 2026)](https://selfh.st/weekly/2026-12-26/) | [More](channels/Self-Host%20Weekly.md)
 
 ## Web Review
 - 2026/12/25 [Web Review, Week 2026-52, XMas edition](https://ervin.ipsquad.net/blog/2026/12/25/web-review-week-2026-52/) | [More](channels/Web%20Review.md)
@@ -86,9 +86,6 @@
 
 ## 拾月通讯
 - 2026/11/08 [2026年第45周](https://www.skyue.com/26110822.html) | [More](channels/%E6%8B%BE%E6%9C%88%E9%80%9A%E8%AE%AF.md)
-
-## Taxodium
-- 2026/10/12 [Zine#60 - 追加與回顧笔記法、通風、天國拯救](https://taxodium.ink/60.html) | [More](channels/Taxodium.md)
 
 ## Airing's Weekly
 - 2026/09/06 [月刊（第36期）：伊始](https://ursb.me/posts/weekly-36/) | [More](channels/Airing%27s%20Weekly.md)

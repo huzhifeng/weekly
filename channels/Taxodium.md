@@ -1,3 +1,4 @@
+- [Zine#61 - 讓生活慢下來一些、Internet Friends、高能動性](https://taxodium.ink/61.html)
 - [Zine#60 - 追加與回顧笔記法、通風、天國拯救](https://taxodium.ink/60.html)
 - [Zine#59 - 和手機的關係、謠言、已讀不回](https://taxodium.ink/59.html)
 - [Zine#58 - 用合理的排版引导讀者閱讀、值得熬夜的事情都值得早起](https://taxodium.ink/58.html)
